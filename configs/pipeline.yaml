@@ -1,0 +1,32 @@
+seed: 42
+
+paths:
+  data_root: "data/synthetic"
+  results_root: "results/v1_run"
+  knowledge_base_dir: "knowledge_base"
+  eval_benchmark_path: "configs/eval_benchmark.json"
+
+data_generation:
+  n_applicants: 15000
+  n_months: 18
+  oot_start_month: 14          # Months 1-13 Train/Val, Months 14-18 Unseen Out-of-Time Test
+  base_default_rate: 0.075
+  oot_macro_drift_strength: 0.35
+
+modeling:
+  woe_n_bins: 6
+  psi_bins: 10
+  psi_warn_threshold: 0.10
+  psi_alert_threshold: 0.25
+  interest_margin_rate: 0.14   # Net revenue rate on performing loans
+  loss_given_default: 0.65     # LGD for defaulted loans
+
+ab_testing:
+  alpha: 0.05
+  power: 0.80
+  expected_treatment_ratio: 0.50
+  srm_alpha: 0.01
+
+copilot:
+  top_k: 3
+  min_relevance_score: 0.08

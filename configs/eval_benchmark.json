@@ -1,0 +1,17 @@
+[
+  {"id": "Q01", "query": "What PSI threshold requires escalating to the Model Risk Committee and recalibration?", "expected_doc": "model_risk_governance.md", "expected_keywords": ["0.25", "escalate", "recalibration"]},
+  {"id": "Q02", "query": "Why is random cross-sectional train test splitting insufficient for credit risk validation?", "expected_doc": "model_risk_governance.md", "expected_keywords": ["Out-of-Time", "macroeconomic", "random"]},
+  {"id": "Q03", "query": "What metrics should be reported for imbalanced retail credit portfolios?", "expected_doc": "model_risk_governance.md", "expected_keywords": ["PR-AUC", "KS", "Brier"]},
+  {"id": "Q04", "query": "How is Expected Loss calculated for an approved retail loan?", "expected_doc": "credit_underwriting_policy.md", "expected_keywords": ["PD", "LGD", "EAD"]},
+  {"id": "Q05", "query": "What behavioral triggers require adverse action reason codes in credit underwriting?", "expected_doc": "credit_underwriting_policy.md", "expected_keywords": ["dpd30", "util_trend", "WOE"]},
+  {"id": "Q06", "query": "What is the standard LGD and net spread assumption in underwriting policy?", "expected_doc": "credit_underwriting_policy.md", "expected_keywords": ["65%", "14%"]},
+  {"id": "Q07", "query": "What p-value threshold defines a Sample Ratio Mismatch failure in A/B tests?", "expected_doc": "experimentation_and_genai_governance.md", "expected_keywords": ["0.01", "SRM", "chi-square"]},
+  {"id": "Q08", "query": "How does CUPED reduce variance in policy experiments without leakage?", "expected_doc": "experimentation_and_genai_governance.md", "expected_keywords": ["CUPED", "pre-assignment", "covariates"]},
+  {"id": "Q09", "query": "How should analysts control false positives across multiple A/B guardrail KPIs?", "expected_doc": "experimentation_and_genai_governance.md", "expected_keywords": ["Holm-Bonferroni", "p-values"]},
+  {"id": "Q10", "query": "Are autonomous uncited LLM credit approvals allowed under GenAI governance?", "expected_doc": "experimentation_and_genai_governance.md", "expected_keywords": ["prohibited", "citations", "Hold"]},
+  {"id": "Q11", "query": "What happens when monthly PSI falls between 0.10 and 0.25?", "expected_doc": "model_risk_governance.md", "expected_keywords": ["Warning", "CSI", "15 business days"]},
+  {"id": "Q12", "query": "Why must probability outputs be calibrated before pricing?", "expected_doc": "model_risk_governance.md", "expected_keywords": ["Expected Loss", "calibrated", "Brier"]},
+  {"id": "Q13", "query": "What portfolio OOT bad rate requires senior risk committee sign-off?", "expected_doc": "credit_underwriting_policy.md", "expected_keywords": ["6.5%", "sign-off"]},
+  {"id": "Q14", "query": "Which explainability method gives deterministic regulator-auditable denial reasons?", "expected_doc": "credit_underwriting_policy.md", "expected_keywords": ["WOE", "log-odds", "auditable"]},
+  {"id": "Q15", "query": "What controls are mandatory for GenAI copilots in Risk and Compliance?", "expected_doc": "experimentation_and_genai_governance.md", "expected_keywords": ["citations", "schema", "evaluation"]}
+]

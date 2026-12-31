@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated runtime artifacts (keep tracked sample figures under docs/figures/)
+data/
+results/
+*.db
+*.log
+
+# Secrets / IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
